@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jai Maruthi Travels - Corporate Transport Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="JMT Logo" class="logo-img"><span class="logo-text">Jai Maruthi <span>Travels</span></span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div><div class="hero-bg-pattern"></div>
+        <div class="hero-content"><div class="hero-badge">🚗 Trusted by 25+ Corporate Clients</div>
+            <h1 class="hero-title">Corporate Travel,<br><span class="gradient-text">Reimagined</span></h1>
+            <p class="hero-subtitle">Safe, reliable & value-driven corporate transport services across India. We treat our commuters like family.</p>
+            <div class="hero-buttons">
+                <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+                <a href="services.html" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num" data-count="26">0</span>
+                <span class="stat-label">Years</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="25">0</span>
+                <span class="stat-label">+ Clients</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="3">0</span>
+                <span class="stat-label">Cities</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Strip -->
+    <section class="features-strip">
+        <div class="feature-item">
+            <div class="feature-icon">🛡️</div>
+            <div class="feature-text">
+                <h4>Safe & Secure</h4>
+                <p>GPS tracked vehicles</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">⏰</div>
+            <div class="feature-text">
+                <h4>On Time</h4>
+                <p>GPS tracking available</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <div class="feature-text">
+                <h4>Best Value</h4>
+                <p>Competitive pricing</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🤝</div>
+            <div class="feature-text">
+                <h4>24/7 Support</h4>
+                <p>Always available</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section with Scrolling Car -->
+    <section class="choose-section" id="choose-us">
+        <div class="choose-header">
+            <span class="choose-label">Why Choose Us</span>
+            <h2 class="choose-title">Companies Count On <span>Us</span></h2>
+            <p class="choose-desc">Bangalore and beyond: One ride at a time. We help companies elevate everyday commutes for their employees.</p>
+        </div>
+        <div class="choose-layout">
+            <div class="choose-left">
+                <div class="choose-features">
+                    <div class="choose-feature">
+                        <div class="choose-feature-icon">🧼</div>
+                        <div class="choose-feature-text">
+                            <h4>Fleet Hygiene & Inspection</h4>
+                            <p>Well-maintained, inspected, and sanitized vehicles to ensure passenger comfort and safety.</p>
+                        </div>
+                    </div>
+                    <div class="choose-feature">
+                        <div class="choose-feature-icon">🛡️</div>
+                        <div class="choose-feature-text">
+                            <h4>Safety First Approach</h4>
+                            <p>GPS tracking, trained drivers, and 24/7 support for complete peace of mind.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="choose-car-lane">
+                <div class="car-road">
+                    <div class="road-line"></div>
+                    <img src="car-top.png" alt="Car" class="choose-car-img" id="scrollCar">
+                </div>
+            </div>
+            <div class="choose-right">
+                <div class="choose-features">
+                    <div class="choose-feature">
+                        <div class="choose-feature-icon">⏱️</div>
+                        <div class="choose-feature-text">
+                            <h4>On-Time Guarantee</h4>
+                            <p>Punctual pickups and drops with real-time tracking and route optimization.</p>
+                        </div>
+                    </div>
+                    <div class="choose-feature">
+                        <div class="choose-feature-icon">💎</div>
+                        <div class="choose-feature-text">
+                            <h4>Premium Experience</h4>
+                            <p>Executive vehicles and professional chauffeurs for VIP guests and C-suite executives.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview">
+        <div class="section-header">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive transport solutions for your business</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🚌</div>
+                <h3>Corporate Transportation</h3>
+                <p>Dedicated routes with real-time tracking for your workforce.</p>
+                <a href="services.html" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚕</div>
+                <h3>Taxi Services</h3>
+                <p>Seamless pickup and drop</p>
+                <a href="services.html" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">👔</div>
+                <h3>Executive Travel</h3>
+                <p>Premium chauffeur-driven vehicles for VIP guests.</p>
+                <a href="services.html" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌍</div>
+                <h3>Contracts and Rentals</h3>
+                <p>Long-term transportation plans with flexible scheduling.</p>
+                <a href="services.html" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎒</div>
+                <h3>School Commute Solutions</h3>
+                <p>Dedicated school Commute Services with trained drivers, well-maintained vehicles, and a strong commitment to student safety and punctuality.</p>
+                <a href="services.html" class="service-link">Learn More →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview Section -->
+    <section class="gallery-section" id="gallery-preview">
+        <div class="gallery-container">
+            <div class="section-header">
+                <span class="section-label">Our Gallery</span>
+                <h2 class="section-title">Moments That Define <span style="color:var(--orange)">Us</span></h2>
+                <p class="section-subtitle">A glimpse into our fleet, team, CSR initiatives, and milestones</p>
+            </div>
+            <div class="gallery-grid" id="galleryPreviewGrid">
+                <div class="gallery-item featured" data-category="fleet" onclick="openLightbox(0)">
+                    <img src="gallery/fleet/gallery_0.webp" alt="JMT Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Our Premium Fleet</div>
+                        <div class="gallery-overlay-desc">State-of-the-art buses ready for service</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(1)">
+                    <img src="gallery/fleet/gallery_51.webp" alt="Fleet Line-up">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Fleet Overview</div>
+                        <div class="gallery-overlay-desc">Modern buses in our yard</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(2)">
+                    <img src="gallery/fleet/gallery_52.webp" alt="Vehicle Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Fleet Line-up</div>
+                        <div class="gallery-overlay-desc">Our vehicles at the depot</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(3)">
+                    <img src="gallery/fleet/gallery_57.webp" alt="Bus Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Fleet</div>
+                        <div class="gallery-overlay-desc">Well-maintained vehicles</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(4)">
+                    <img src="gallery/awards/gallery_39.webp" alt="Recognition Award">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Recognition & Awards</div>
+                        <div class="gallery-overlay-desc">Honored by authorities</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(5)">
+                    <img src="gallery/csr/gallery_30.webp" alt="CSR Initiative">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">CSR - School Support</div>
+                        <div class="gallery-overlay-desc">Giving back to the community</div>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-cta">
+                <p>Explore our complete photo collection</p>
+                <a href="gallery.html" class="btn btn-primary">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section" id="stats">
+        <div class="stats-container">
+            <div class="stats-header">
+                <span class="section-label">Our Impact</span>
+                <h2 class="section-title">Numbers That Speak</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon">🚗</div>
+                    <div class="stat-number" data-count="250">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-name">Vehicles On Road</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">📍</div>
+                    <div class="stat-number" data-count="3">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-name">Locations</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number" data-count="10000">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-name">Employees Transitted</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🏢</div>
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-name">Clients</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🧳</div>
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-name">Trips Per Day</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Corporate Travel?</h2>
+            <p>Join 25+ companies who trust Jai Maruthi Travels for their transport needs.</p>
+            <a href="contact.html" class="btn btn-primary btn-large">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;"><img src="logo.png" alt="JMT Logo" style="width:40px;height:40px;object-fit:contain;background:rgba(255,255,255,0.1);border-radius:50%;padding:4px;"><h3 style="margin:0;">Jai Maruthi <span>Travels</span></h3></div>
+                <p>Safe, reliable & value-driven corporate transport services across India since 2001.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>📞 +91 8431078277</p>
+                <p>✉️ sales@jaimaruthitravels.com</p>
+                <p>✉️ jaimaruthitravels.nr@gmail.com</p>
+                <p>📍 # 73 & 74, Banashankari Enclave, Thotadaguddadahalli Village, Dasanpura Hobli, Bangalore North, Bengaluru - 560073</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Jai Maruthi Travels. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        <button class="lightbox-nav lightbox-prev" onclick="prevImage()">‹</button>
+        <img src="" alt="Gallery" class="lightbox-img" id="lightboxImg">
+        <button class="lightbox-nav lightbox-next" onclick="nextImage()">›</button>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+    // Preview gallery lightbox images
+    const previewImages = [
+        {src:'gallery/fleet/gallery_0.webp', title:'Our Premium Fleet'},
+        {src:'gallery/fleet/gallery_51.webp', title:'Fleet Overview'},
+        {src:'gallery/fleet/gallery_52.webp', title:'Fleet Line-up'},
+        {src:'gallery/fleet/gallery_57.webp', title:'Bus Fleet'},
+        {src:'gallery/awards/gallery_39.webp', title:'Recognition & Awards'},
+        {src:'gallery/csr/gallery_30.webp', title:'CSR - School Support'}
+    ];
+    let currentPreviewIndex = 0;
+
+    function openLightbox(index) {
+        currentPreviewIndex = index;
+        document.getElementById('lightboxImg').src = previewImages[index].src;
+        document.getElementById('lightboxCaption').textContent = previewImages[index].title;
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+    function nextImage() {
+        currentPreviewIndex = (currentPreviewIndex + 1) % previewImages.length;
+        document.getElementById('lightboxImg').src = previewImages[currentPreviewIndex].src;
+        document.getElementById('lightboxCaption').textContent = previewImages[currentPreviewIndex].title;
+    }
+    function prevImage() {
+        currentPreviewIndex = (currentPreviewIndex - 1 + previewImages.length) % previewImages.length;
+        document.getElementById('lightboxImg').src = previewImages[currentPreviewIndex].src;
+        document.getElementById('lightboxCaption').textContent = previewImages[currentPreviewIndex].title;
+    }
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+        if(e.target === this) closeLightbox();
+    });
+    document.addEventListener('keydown', function(e) {
+        if(!document.getElementById('lightbox').classList.contains('active')) return;
+        if(e.key === 'Escape') closeLightbox();
+        if(e.key === 'ArrowRight') nextImage();
+        if(e.key === 'ArrowLeft') prevImage();
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Jai Maruthi Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="JMT Logo" class="logo-img"><span class="logo-text">Jai Maruthi <span>Travels</span></span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>Our <span class="gradient-text">Gallery</span></h1>
+            <p>A visual journey through our fleet, team, CSR initiatives, and milestones</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <!-- Filter Tabs -->
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-filter="all" onclick="filterGallery('all')">All Photos</button>
+                <button class="gallery-tab" data-filter="fleet" onclick="filterGallery('fleet')">🚍 Our Fleet</button>
+                <button class="gallery-tab" data-filter="csr" onclick="filterGallery('csr')">🤝 CSR & Community</button>
+                <button class="gallery-tab" data-filter="awards" onclick="filterGallery('awards')">🏆 Awards & Recognition</button>
+                <button class="gallery-tab" data-filter="health" onclick="filterGallery('health')">❤️ Health Checkups</button>
+                <button class="gallery-tab" data-filter="training" onclick="filterGallery('training')">📚 Driver Training</button>
+                <button class="gallery-tab" data-filter="technology" onclick="filterGallery('technology')">📡 Technology</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- FLEET -->
+                <div class="gallery-item featured" data-category="fleet" onclick="openLightbox(0)">
+                    <img src="gallery/fleet/gallery_0.webp" alt="JMT Premium Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Premium Fleet</div>
+                        <div class="gallery-overlay-desc">State-of-the-art buses ready for corporate service</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(1)">
+                    <img src="gallery/fleet/gallery_11.webp" alt="Fleet Line-up">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Fleet Overview</div>
+                        <div class="gallery-overlay-desc">Modern buses in our yard</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(2)">
+                    <img src="gallery/fleet/gallery_22.webp" alt="Vehicle Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Fleet Line-up</div>
+                        <div class="gallery-overlay-desc">Our vehicles at the depot</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(3)">
+                    <img src="gallery/fleet/gallery_51.webp" alt="Bus Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Fleet</div>
+                        <div class="gallery-overlay-desc">Well-maintained vehicles</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(4)">
+                    <img src="gallery/fleet/gallery_52.webp" alt="Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Our Vehicles</div>
+                        <div class="gallery-overlay-desc">Ready for daily operations</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(5)">
+                    <img src="gallery/fleet/gallery_53.webp" alt="Bus Line-up">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Line-up</div>
+                        <div class="gallery-overlay-desc">Fleet at our facility</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(6)">
+                    <img src="gallery/fleet/gallery_54.webp" alt="Buses">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Collection</div>
+                        <div class="gallery-overlay-desc">Our growing fleet</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(7)">
+                    <img src="gallery/fleet/gallery_56.webp" alt="Team with Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Team & Fleet</div>
+                        <div class="gallery-overlay-desc">Our dedicated team with vehicles</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(8)">
+                    <img src="gallery/fleet/gallery_57.webp" alt="Decorated Buses">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Decorated Buses</div>
+                        <div class="gallery-overlay-desc">Special occasion fleet</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(9)">
+                    <img src="gallery/fleet/gallery_58.webp" alt="Fleet View">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Fleet View</div>
+                        <div class="gallery-overlay-desc">Multiple buses ready</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(10)">
+                    <img src="gallery/fleet/gallery_59.webp" alt="Buses at Yard">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Buses at Yard</div>
+                        <div class="gallery-overlay-desc">Fleet maintenance area</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(11)">
+                    <img src="gallery/fleet/gallery_60.webp" alt="Evening Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Evening Fleet</div>
+                        <div class="gallery-overlay-desc">Buses at sunset</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(12)">
+                    <img src="gallery/fleet/gallery_61.webp" alt="Fleet Sunset">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Sunset Fleet</div>
+                        <div class="gallery-overlay-desc">Beautiful evening view</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(13)">
+                    <img src="gallery/fleet/gallery_62.webp" alt="Night Fleet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Night Operations</div>
+                        <div class="gallery-overlay-desc">24/7 service ready</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(14)">
+                    <img src="gallery/fleet/gallery_63.webp" alt="Team Photo">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Our Team</div>
+                        <div class="gallery-overlay-desc">Dedicated drivers and staff</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(15)">
+                    <img src="gallery/fleet/gallery_64.webp" alt="Bus Front">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Front View</div>
+                        <div class="gallery-overlay-desc">Premium vehicle design</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(16)">
+                    <img src="gallery/fleet/gallery_65.webp" alt="Bus Side">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Side View</div>
+                        <div class="gallery-overlay-desc">Corporate branding</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(17)">
+                    <img src="gallery/fleet/gallery_67.webp" alt="Bus Profile">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Bus Profile</div>
+                        <div class="gallery-overlay-desc">Full side view</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fleet" onclick="openLightbox(18)">
+                    <img src="gallery/fleet/gallery_68.webp" alt="Bus Night">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Night Service</div>
+                        <div class="gallery-overlay-desc">Ready for night operations</div>
+                    </div>
+                </div>
+
+                <!-- CSR -->
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(19)">
+                    <img src="gallery/csr/gallery_12.webp" alt="CSR Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">CSR Event</div>
+                        <div class="gallery-overlay-desc">Community engagement</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(20)">
+                    <img src="gallery/csr/gallery_13.webp" alt="School Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Program</div>
+                        <div class="gallery-overlay-desc">Supporting education</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(21)">
+                    <img src="gallery/csr/gallery_14.webp" alt="Group Photo">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Community Gathering</div>
+                        <div class="gallery-overlay-desc">Team with community</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(22)">
+                    <img src="gallery/csr/gallery_15.webp" alt="Award Ceremony">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Recognition Event</div>
+                        <div class="gallery-overlay-desc">Celebrating achievements</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(23)">
+                    <img src="gallery/csr/gallery_20.webp" alt="School Support">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Support</div>
+                        <div class="gallery-overlay-desc">Providing educational materials</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(24)">
+                    <img src="gallery/csr/gallery_21.webp" alt="Community">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Community Support</div>
+                        <div class="gallery-overlay-desc">Helping the needy</div>
+                    </div>
+                </div>
+                <div class="gallery-item featured" data-category="csr" onclick="openLightbox(25)">
+                    <img src="gallery/csr/gallery_30.webp" alt="School Children">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Children</div>
+                        <div class="gallery-overlay-desc">Books and stationery distribution</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(26)">
+                    <img src="gallery/csr/gallery_31.webp" alt="School Visit">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Visit</div>
+                        <div class="gallery-overlay-desc">Visiting government schools</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(27)">
+                    <img src="gallery/csr/gallery_32.webp" alt="School Gate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Gate</div>
+                        <div class="gallery-overlay-desc">Supporting 100+ schools</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(28)">
+                    <img src="gallery/csr/gallery_34.webp" alt="Students">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Happy Students</div>
+                        <div class="gallery-overlay-desc">Receiving study materials</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(29)">
+                    <img src="gallery/csr/gallery_35.webp" alt="Group">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Group Photo</div>
+                        <div class="gallery-overlay-desc">Team with students</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(30)">
+                    <img src="gallery/csr/gallery_36.webp" alt="School Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Event</div>
+                        <div class="gallery-overlay-desc">Educational support program</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(31)">
+                    <img src="gallery/csr/gallery_37.webp" alt="Distribution">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Distribution</div>
+                        <div class="gallery-overlay-desc">Stationery distribution</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="csr" onclick="openLightbox(32)">
+                    <img src="gallery/csr/gallery_38.webp" alt="School Program">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">School Program</div>
+                        <div class="gallery-overlay-desc">Annual CSR initiative</div>
+                    </div>
+                </div>
+
+                <!-- AWARDS -->
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(33)">
+                    <img src="gallery/awards/gallery_39.webp" alt="Police Recognition">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Police Recognition</div>
+                        <div class="gallery-overlay-desc">Honored by authorities</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(34)">
+                    <img src="gallery/awards/gallery_40.webp" alt="Award Ceremony">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Award Ceremony</div>
+                        <div class="gallery-overlay-desc">Receiving recognition</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(35)">
+                    <img src="gallery/awards/gallery_41.webp" alt="Trophy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Trophy Ceremony</div>
+                        <div class="gallery-overlay-desc">Best performer awards</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(36)">
+                    <img src="gallery/awards/gallery_42.webp" alt="Inauguration">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Inauguration</div>
+                        <div class="gallery-overlay-desc">Special event ceremony</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(37)">
+                    <img src="gallery/awards/gallery_43.webp" alt="Recognition">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Industry Recognition</div>
+                        <div class="gallery-overlay-desc">Award from partners</div>
+                    </div>
+                </div>
+                <div class="gallery-item featured" data-category="awards" onclick="openLightbox(38)">
+                    <img src="gallery/awards/gallery_45.webp" alt="Spiritual Leader">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Spiritual Blessing</div>
+                        <div class="gallery-overlay-desc">Honored by spiritual leader</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(39)">
+                    <img src="gallery/awards/gallery_46.webp" alt="Ceremony">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Ceremony</div>
+                        <div class="gallery-overlay-desc">Special recognition event</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(40)">
+                    <img src="gallery/awards/gallery_47.webp" alt="Award Function">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Award Function</div>
+                        <div class="gallery-overlay-desc">Annual recognition program</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(41)">
+                    <img src="gallery/awards/gallery_48.webp" alt="Group Award">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Group Award</div>
+                        <div class="gallery-overlay-desc">Team recognition</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(42)">
+                    <img src="gallery/awards/gallery_49.webp" alt="Celebration">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Celebration</div>
+                        <div class="gallery-overlay-desc">Milestone celebration</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="awards" onclick="openLightbox(43)">
+                    <img src="gallery/awards/gallery_50.webp" alt="Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Special Event</div>
+                        <div class="gallery-overlay-desc">Community celebration</div>
+                    </div>
+                </div>
+
+                <!-- HEALTH -->
+                <div class="gallery-item" data-category="health" onclick="openLightbox(44)">
+                    <img src="gallery/health/gallery_17.webp" alt="Eye Checkup">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Eye Checkup</div>
+                        <div class="gallery-overlay-desc">Driver health screening</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="health" onclick="openLightbox(45)">
+                    <img src="gallery/health/gallery_18.webp" alt="Health Camp">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Health Camp</div>
+                        <div class="gallery-overlay-desc">Regular health checkups</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="health" onclick="openLightbox(46)">
+                    <img src="gallery/health/gallery_19.webp" alt="Medical Check">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Medical Check</div>
+                        <div class="gallery-overlay-desc">Quarterly health programs</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="health" onclick="openLightbox(47)">
+                    <img src="gallery/health/gallery_23.webp" alt="Health Screening">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Health Screening</div>
+                        <div class="gallery-overlay-desc">Doctor consultation</div>
+                    </div>
+                </div>
+
+                <!-- TRAINING -->
+                <div class="gallery-item" data-category="training" onclick="openLightbox(48)">
+                    <img src="gallery/training/gallery_9.webp" alt="Driver Training">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Driver Training</div>
+                        <div class="gallery-overlay-desc">Safety training session</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="training" onclick="openLightbox(49)">
+                    <img src="gallery/training/gallery_10.webp" alt="Training Session">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">Training Session</div>
+                        <div class="gallery-overlay-desc">Defensive driving course</div>
+                    </div>
+                </div>
+
+                <!-- TECHNOLOGY -->
+                <div class="gallery-item" data-category="technology" onclick="openLightbox(50)">
+                    <img src="gallery/technology/gallery_7.webp" alt="GPS Tracking">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">GPS Tracking</div>
+                        <div class="gallery-overlay-desc">Real-time vehicle monitoring</div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="technology" onclick="openLightbox(51)">
+                    <img src="gallery/technology/gallery_8.webp" alt="CCTV System">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">🔍</div>
+                        <div class="gallery-overlay-title">CCTV System</div>
+                        <div class="gallery-overlay-desc">24/7 surveillance in vehicles</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;"><img src="logo.png" alt="JMT Logo" style="width:40px;height:40px;object-fit:contain;background:rgba(255,255,255,0.1);border-radius:50%;padding:4px;"><h3 style="margin:0;">Jai Maruthi <span>Travels</span></h3></div>
+                <p>Safe, reliable & value-driven corporate transport services across India since 2001.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>📞 +91 8431078277</p>
+                <p>✉️ sales@jaimaruthitravels.com</p>
+                <p>✉️ jaimaruthitravels.nr@gmail.com</p>
+                <p>📍 # 73 & 74, Banashankari Enclave, Thotadaguddadahalli Village, Dasanpura Hobli, Bangalore North, Bengaluru - 560073</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Jai Maruthi Travels. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        <button class="lightbox-nav lightbox-prev" onclick="prevImage()">‹</button>
+        <img src="" alt="Gallery" class="lightbox-img" id="lightboxImg">
+        <button class="lightbox-nav lightbox-next" onclick="nextImage()">›</button>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+    // Gallery filter logic
+    let currentFilter = 'all';
+    let visibleItems = [];
+    let currentIndex = 0;
+
+    const allGalleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+
+    function filterGallery(category) {
+        currentFilter = category;
+
+        // Update tabs
+        document.querySelectorAll('.gallery-tab').forEach(tab => {
+            tab.classList.toggle('active', tab.dataset.filter === category);
+        });
+
+        // Filter items with animation
+        const grid = document.getElementById('galleryGrid');
+        grid.classList.add('fade-out');
+
+        setTimeout(() => {
+            allGalleryItems.forEach(item => {
+                const itemCat = item.dataset.category;
+                if (category === 'all' || itemCat === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+            updateVisibleItems();
+            grid.classList.remove('fade-out');
+        }, 300);
+    }
+
+    function updateVisibleItems() {
+        visibleItems = allGalleryItems.filter(item => item.style.display !== 'none');
+    }
+
+    function openLightbox(index) {
+        updateVisibleItems();
+        // Find the actual index in visible items
+        const clickedItem = allGalleryItems[index];
+        currentIndex = visibleItems.indexOf(clickedItem);
+        if (currentIndex === -1) currentIndex = 0;
+
+        const item = visibleItems[currentIndex];
+        const img = item.querySelector('img');
+        const title = item.querySelector('.gallery-overlay-title').textContent;
+
+        document.getElementById('lightboxImg').src = img.src;
+        document.getElementById('lightboxCaption').textContent = title;
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    function nextImage() {
+        updateVisibleItems();
+        currentIndex = (currentIndex + 1) % visibleItems.length;
+        const item = visibleItems[currentIndex];
+        document.getElementById('lightboxImg').src = item.querySelector('img').src;
+        document.getElementById('lightboxCaption').textContent = item.querySelector('.gallery-overlay-title').textContent;
+    }
+
+    function prevImage() {
+        updateVisibleItems();
+        currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length;
+        const item = visibleItems[currentIndex];
+        document.getElementById('lightboxImg').src = item.querySelector('img').src;
+        document.getElementById('lightboxCaption').textContent = item.querySelector('.gallery-overlay-title').textContent;
+    }
+
+    // Lightbox click outside to close
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+        if(e.target === this) closeLightbox();
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+        if(!document.getElementById('lightbox').classList.contains('active')) return;
+        if(e.key === 'Escape') closeLightbox();
+        if(e.key === 'ArrowRight') nextImage();
+        if(e.key === 'ArrowLeft') prevImage();
+    });
+
+    // Touch swipe support
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const lightbox = document.getElementById('lightbox');
+
+    lightbox.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; });
+    lightbox.addEventListener('touchend', e => {
+        touchEndX = e.changedTouches[0].screenX;
+        if (touchStartX - touchEndX > 50) nextImage();
+        if (touchEndX - touchStartX > 50) prevImage();
+    });
+
+    // Initialize
+    updateVisibleItems();
+    </script>
+</body>
+</html>
